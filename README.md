@@ -32,7 +32,9 @@ This project was developed as part of my hands-on cybersecurity learning journey
 python-security-log-analyzer/
 ├── log_analyzer.py
 ├── security.log
-└── README.md
+├── README.md
+└── Project_Screenshots/
+    └── analyzer-output.png
 ```
 
 ## How to Run
@@ -57,6 +59,10 @@ Using the included fictional security log file, the program identifies:
 - Failed logins: 8
 - Suspicious IP addresses: 2
 - Accounts with repeated failures: 2
+  
+## Program Output
+
+![Python Security Log Analyzer output](Project_Screenshots/analyzer-output.png)
 
 ## Security Note
 
